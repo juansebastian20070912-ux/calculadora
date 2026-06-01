@@ -34,6 +34,9 @@ botones.forEach (boton => {
           }
           catch {
             pantalla.value = "Error Capa 8"
+            setTimeout(() => {
+              pantalla.value = "0"
+            }, 2000)
           }
           return
         }
